@@ -519,12 +519,14 @@ function addScheduleMyCalendar() {
       `登録予定：${schedule.startTime} ～ ${schedule.endTime}`
     );
 
-    // カレンダーへの予定登録（実装予定）
-    // calendar.createEvent(
-    //   "勤務予定",
-    //   schedule.startTime,
-    //   schedule.endTime
-    // );
+    // カレンダーへの予定登録
+    calendar.createEvent(
+      `${schedule.startTime} ~ ${schedule.endTime}`,
+      schedule.startTime,
+      schedule.endTime
+    );
+
+    // （実装予定）
 
   });
 }
