@@ -27,8 +27,12 @@ const FILTER_RULES = [
     labelName: '親ラベル名/子ラベル名'
   },
   {
-    query: '{"検索したい文字列" "検索したい文字列"} -label:_deleteTarget',
-    labelName: '_deleteTarget'
+    query: '{"検索したい文字列" "検索したい文字列"} -label:親ラベル名/子ラベル名',
+    labelName: '親ラベル名/子ラベル名'
+  },
+  {
+    query: 'from:削除したいメールアドレスの一部 削除したいメールアドレスの一部 削除したいメールアドレスの一部 -label:_deleteTarget',
+    labelName:'_deleteTarget'
   }
 ];
 
